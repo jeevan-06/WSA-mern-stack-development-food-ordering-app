@@ -45,7 +45,7 @@ const Home = () => {
         <div className="hero-image-container animate-fade-in" style={{ animationDelay: '0.2s' }}>
           <div className="circular-image-wrapper">
             <img 
-              src="/images/main dish.png" 
+              src="/images/main dish 1.png" 
               alt="Delicious premium food" 
               className="hero-image-circle"
             />

@@ -11,8 +11,12 @@ const addressSchema = new mongoose.Schema({
 const userSchema = new mongoose.Schema({
   name: { type: String, required: true },
   email: { type: String, required: true, unique: true },
-  password: { type: String, required: true, select: false },
-  role: { type: String, enum: ['customer', 'restaurant-owner', 'admin'], default: 'customer' },
+  password: { type: String, select: false }, // Not required if logging in via Google
+  googleId: { type: String }, // For Google OAuth
+  phone: { type: String },
+  profilePicture: { type: String },
+  walletBalance: { type: Number, default: 0 },
+  role: { type: String, enum: ['customer', 'restaurant-owner', 'admin', 'delivery-partner'], default: 'customer' },
   addresses: [addressSchema],
 }, { timestamps: true });
 

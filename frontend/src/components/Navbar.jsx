@@ -12,20 +12,20 @@ const Navbar = () => {
 
   const handleLogout = () => {
     logout();
-    navigate('/');
+    navigate('/login');
   };
 
   return (
     <nav className="navbar glass-panel">
       <div className="container nav-container">
-        <Link to="/" className="nav-logo">
+        <Link to="/home" className="nav-logo">
           Flavor<span>Dash</span>
         </Link>
         <div className="nav-links">
           <Link to="/menu" className="nav-link">Menu</Link>
-          <Link to="/" className="nav-link">How it Works</Link>
-          <Link to="/" className="nav-link">Cuisines</Link>
-          <Link to="/" className="nav-link">Locations</Link>
+          <Link to="/home" className="nav-link">How it Works</Link>
+          <Link to="/home" className="nav-link">Cuisines</Link>
+          <Link to="/home" className="nav-link">Locations</Link>
           {user && <Link to="/orders" className="nav-link">Orders</Link>}
         </div>
         <div className="nav-actions">

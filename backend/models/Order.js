@@ -22,11 +22,13 @@ const orderSchema = new mongoose.Schema({
   itemsPrice: { type: Number, required: true },
   taxPrice: { type: Number, required: true },
   shippingPrice: { type: Number, required: true },
+  couponCode: { type: String },
+  discountAmount: { type: Number, default: 0 },
   totalPrice: { type: Number, required: true },
   status: { 
     type: String, 
-    enum: ['placed', 'confirmed', 'preparing', 'out for delivery', 'delivered', 'cancelled'],
-    default: 'placed'
+    enum: ['Placed', 'Accepted', 'Preparing', 'Ready', 'Picked Up', 'On the Way', 'Delivered', 'Cancelled'],
+    default: 'Placed'
   },
   deliveredAt: { type: Date },
 }, { timestamps: true });
